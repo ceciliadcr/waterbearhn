@@ -1,0 +1,64 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.demo-card-header-pic .card-content-padding .date {
+  color: #8e8e93;
+}
+
+
+.tumbler-banner {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+
+.tumbler-banner-1 {
+  background-image: url('https://www.nordicvisitor.com/images/switzerland/view-of-the-matterhorn-with-hikers-switzerland.jpg');
+}
+
+
+.tumbler-banner-2 {
+  background-image: url('https://www.journeyera.com/wp-content/uploads/2020/05/interlaken-hiking-guide-hikes-near-interlaken-04228.jpg');
+}
+
+.tumbler-banner-3 {
+  background-image: url('https://static.independent.co.uk/s3fs-public/thumbnails/image/2019/10/15/09/istock-483629308.jpg');
+}
+
+.tumbler-banner-4 {
+  background-image: url('https://media.myswitzerland.com/image/fetch/c_lfill,g_auto,w_3200,h_1800/f_auto,q_80,fl_keep_iptc/https://www.myswitzerland.com/-/media/dam/accommodations/other%20types%20of%20accommodations/campings/meta%20page%20image%20winter/1110_32001800.jpeg');
+}
+
+
+.tumbler-banner::before,
+.tumbler-banner-1::before,
+.tumbler-banner-2::before,
+.tumbler-banner-3::before,
+.tumbler-banner-4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 25, 33, 0.414);
+}
+
+
+.tumbler-banner h1,
+.tumbler-banner-1 h1,
+.tumbler-banner-2 h1,
+.tumbler-banner-3 h1,
+.tumbler-banner-4 h1 {
+  color: white;
+  font-size: 28px;
+  position: relative;
+  z-index: 1;
+  margin: 0;
+}
